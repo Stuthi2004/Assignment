@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h2>Disease Details</h2>
+
+{% if data.error %}
+    <p>{{ data.error }}</p>
+{% else %}
+    <h3>{{ data.name }}</h3>
+    <p>{{ data.summary }}</p>
+{% endif %}
+
+<br>
+<a href="/">Search Again</a>
+
+</body>
+</html>
